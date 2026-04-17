@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../src/index.css"],
+  "sourcesContent": ["div {\r\n    border: 2px solid rgb(207, 108, 15);\r\n}"],
+  "mappings": "AAAA,IACI,OAAQ,IAAI,MAAM,IAAI,GAAG,CAAE,GAAG,CAAE,GACpC",
+  "names": []
+}
