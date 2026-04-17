@@ -1,0 +1,23 @@
+h1 {
+    color: #fff;
+    font-size: 2.5rem;
+    background: linear-gradient(135deg, #232526 0%, #414345 100%);
+    padding: 24px 32px;
+    border-radius: 18px;
+    text-align: center;
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+    text-shadow: 0 2px 16px #000, 0 1px 0 #232526;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37), 0 1.5px 8px 0 #000a inset;
+    letter-spacing: 2px;
+    border: 2px solid #232526;
+    margin-top: 40px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+h1:hover {
+    transform: scale(0.98) rotate(-1deg);
+    box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.47), 0 2px 12px 0 #000a inset;
+    border-color: #00ffe7;
+    color: #00ffe7;
+    cursor: pointer;
+}
